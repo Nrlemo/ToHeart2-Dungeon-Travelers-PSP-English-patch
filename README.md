@@ -40,12 +40,19 @@ Known limitations:
 
 ## Screenshots
 
+Captured on PPSSPP from pre-release builds.
+
 | | |
 |---|---|
-| <img src="screenshots/gallery/00-dedication.jpg" alt="Dedication screen artwork"><br><sub>Dedication screen artwork</sub> | <img src="screenshots/gallery/01-dialogue.png" alt="Story dialogue"><br><sub>Story dialogue</sub> |
-| <img src="screenshots/gallery/02-status.png" alt="Status screen"><br><sub>Status screen</sub> | |
+| <img src="screenshots/gallery/01-dialogue.png" alt="Story dialogue"><br><sub>Story dialogue</sub> | <img src="screenshots/gallery/02-profiles.png" alt="Character profiles"><br><sub>Character profiles</sub> |
+| <img src="screenshots/gallery/03-world-map.png" alt="World map"><br><sub>World map</sub> | <img src="screenshots/gallery/04-character-select.png" alt="Character selection"><br><sub>Character selection</sub> |
+| <img src="screenshots/gallery/05-battle.png" alt="Battle"><br><sub>Battle</sub> | <img src="screenshots/gallery/06-result.png" alt="Battle results"><br><sub>Battle results</sub> |
+| <img src="screenshots/gallery/07-dungeon-menu.png" alt="Dungeon menu"><br><sub>Dungeon menu</sub> | <img src="screenshots/gallery/08-status.png" alt="Status and equipment"><br><sub>Status and equipment</sub> |
 
-Game screens captured on PPSSPP from pre-release builds.
+<p align="center">
+  <img src="screenshots/gallery/00-dedication.jpg" width="640" alt="Dedication screen artwork">
+  <br><sub>Dedication screen artwork</sub>
+</p>
 
 ## Installation
 
