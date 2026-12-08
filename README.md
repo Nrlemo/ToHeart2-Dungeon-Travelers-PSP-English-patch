@@ -49,11 +49,6 @@ Captured on PPSSPP from pre-release builds.
 | <img src="screenshots/gallery/05-battle.png" alt="Battle"><br><sub>Battle</sub> | <img src="screenshots/gallery/06-result.png" alt="Battle results"><br><sub>Battle results</sub> |
 | <img src="screenshots/gallery/07-dungeon-menu.png" alt="Dungeon menu"><br><sub>Dungeon menu</sub> | <img src="screenshots/gallery/08-status.png" alt="Status and equipment"><br><sub>Status and equipment</sub> |
 
-<p align="center">
-  <img src="screenshots/gallery/00-dedication.jpg" width="640" alt="Dedication screen artwork">
-  <br><sub>Dedication screen artwork</sub>
-</p>
-
 ## Installation
 
 You need **your own copy** of the Japanese game. No game image or game data is distributed here, only a patch.
