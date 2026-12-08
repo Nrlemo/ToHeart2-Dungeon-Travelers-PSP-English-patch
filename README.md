@@ -58,8 +58,8 @@ You need **your own copy** of the Japanese game. No game image or game data is d
 | File | MD5 | Size |
 |---|---|---|
 | Japanese ISO (ULJM-05873, v1.04, [redump 114177](http://redump.org/disc/114177/)), required base | `874b70a7c78de667994d79826f876902` | 1,317,830,656 B |
-| `ToHeart2DT_PSP_EN_v1.00-rc01.xdelta` | TBD | TBD |
-| Patched ISO (result), v1.00-rc01 | TBD | TBD |
+| `ToHeart2DT_PSP_EN_v1.00-rc01.xdelta` | `c4f5845775c4c8d081741af5d161dadb` | 11,825,128 B |
+| Patched ISO (result), v1.00-rc01 | `9aebdf9e2b0bd242c2b3b3a5a64ea783` | 1,614,755,840 B |
 
 **2. Download** the `.xdelta` file from the [Releases page](https://github.com/Nrlemo/ToHeart2-Dungeon-Travelers-PSP-English-patch/releases).
 
@@ -76,7 +76,7 @@ Your original ISO is never modified. Check the result with `scripts/verify_md5.s
 
 **4. Play** on PPSSPP or on a PSP that can load ISOs.
 
-> 💾 **Data Install:** the patched game uses its own install folder, so data installed by the Japanese game is ignored. Run the install again from the title menu if you want it. The old folder, `PSP/SAVEDATA/ULJM05873T2DT_DATA`, is not used by the patched game and can be deleted to free space. If you installed with a test build of this patch, delete `ULJM05873T2DT_DATB` and install again.
+> 💾 **Data Install:** the patched game uses its own install folder, so data installed by the Japanese game is ignored. Run the install again from the title menu if you want it. The old folder, `PSP/SAVEDATA/ULJM05873T2DT_DATA`, is not used by the patched game and can be deleted to free space. Test builds of this patch used `ULJM05873T2DT_DATB`; v1.00-rc01 ignores it too, so delete it and install again if you want installed data.
 >
 > Emulator save states from the Japanese game or other builds will not work correctly.
 
